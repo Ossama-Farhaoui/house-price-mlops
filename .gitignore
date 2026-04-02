@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+.pytest_cache/
+mlruns/
+src/mlruns/
+mlflow.db
+*.pkl
